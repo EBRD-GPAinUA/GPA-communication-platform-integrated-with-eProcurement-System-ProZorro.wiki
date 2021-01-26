@@ -11,9 +11,9 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Generator content="Microsoft Word 15">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
-href="WiKi%20Summary%20Case%20Study%20Template.files/filelist.xml">
+href="WiKi%20Summary%20Case%20Study%20Template-2.files/filelist.xml">
 <link rel=Edit-Time-Data
-href="WiKi%20Summary%20Case%20Study%20Template.files/editdata.mso">
+href="WiKi%20Summary%20Case%20Study%20Template-2.files/editdata.mso">
 <!--[if !mso]>
 <style>
 v\:* {behavior:url(#default#VML);}
@@ -26,41 +26,41 @@ w\:* {behavior:url(#default#VML);}
   <o:Author>Tarik S</o:Author>
   <o:Template>Normal</o:Template>
   <o:LastAuthor>Tarik S</o:LastAuthor>
-  <o:Revision>3</o:Revision>
-  <o:TotalTime>66</o:TotalTime>
-  <o:Created>2021-01-26T12:20:00Z</o:Created>
-  <o:LastSaved>2021-01-26T12:32:00Z</o:LastSaved>
-  <o:Pages>1</o:Pages>
-  <o:Words>864</o:Words>
-  <o:Characters>4931</o:Characters>
-  <o:Lines>41</o:Lines>
+  <o:Revision>2</o:Revision>
+  <o:TotalTime>32</o:TotalTime>
+  <o:Created>2021-01-26T15:35:00Z</o:Created>
+  <o:LastSaved>2021-01-26T15:35:00Z</o:LastSaved>
+  <o:Pages>3</o:Pages>
+  <o:Words>828</o:Words>
+  <o:Characters>4725</o:Characters>
+  <o:Lines>39</o:Lines>
   <o:Paragraphs>11</o:Paragraphs>
-  <o:CharactersWithSpaces>5784</o:CharactersWithSpaces>
+  <o:CharactersWithSpaces>5542</o:CharactersWithSpaces>
   <o:Version>16.00</o:Version>
  </o:DocumentProperties>
  <o:OfficeDocumentSettings>
+  <o:RelyOnVML/>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
 </xml><![endif]-->
-<link rel=dataStoreItem
-href="WiKi%20Summary%20Case%20Study%20Template.files/item0006.xml"
-target="WiKi%20Summary%20Case%20Study%20Template.files/props007.xml">
 <link rel=themeData
-href="WiKi%20Summary%20Case%20Study%20Template.files/themedata.thmx">
+href="WiKi%20Summary%20Case%20Study%20Template-2.files/themedata.thmx">
 <link rel=colorSchemeMapping
-href="WiKi%20Summary%20Case%20Study%20Template.files/colorschememapping.xml">
+href="WiKi%20Summary%20Case%20Study%20Template-2.files/colorschememapping.xml">
 <!--[if gte mso 9]><xml>
  <w:WordDocument>
   <w:SpellingState>Clean</w:SpellingState>
   <w:GrammarState>Clean</w:GrammarState>
   <w:TrackMoves>false</w:TrackMoves>
   <w:TrackFormatting/>
+  <w:HyphenationZone>21</w:HyphenationZone>
   <w:PunctuationKerning/>
   <w:ValidateAgainstSchemas/>
   <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
   <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
   <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
   <w:DoNotPromoteQF/>
+  <w:LidThemeOther>UK</w:LidThemeOther>
   <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
   <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
   <w:Compatibility>
@@ -296,8 +296,6 @@ href="WiKi%20Summary%20Case%20Study%20Template.files/colorschememapping.xml">
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="HTML Variable"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Normal Table"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="annotation subject"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="No List"/>
@@ -390,12 +388,8 @@ href="WiKi%20Summary%20Case%20Study%20Template.files/colorschememapping.xml">
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Table Web 2"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Web 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Balloon Text"/>
   <w:LsdException Locked="false" Priority="39" Name="Table Grid"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Theme"/>
   <w:LsdException Locked="false" SemiHidden="true" Name="Placeholder Text"/>
   <w:LsdException Locked="false" Priority="1" QFormat="true" Name="No Spacing"/>
   <w:LsdException Locked="false" Priority="60" Name="Light Shading"/>
@@ -682,17 +676,24 @@ href="WiKi%20Summary%20Case%20Study%20Template.files/colorschememapping.xml">
 @font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
-	mso-font-charset:204;
+	mso-font-charset:0;
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
-	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+	mso-font-signature:3 0 0 0 1 0;}
 @font-face
 	{font-family:Calibri;
 	panose-1:2 15 5 2 2 2 4 3 2 4;
 	mso-font-charset:204;
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
-	mso-font-signature:-536859905 1073786111 1 0 511 0;}
+	mso-font-signature:-469750017 -1073732485 9 0 511 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;
+	mso-font-charset:204;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:-469750017 -1073683329 9 0 511 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
@@ -783,6 +784,28 @@ h3
 	mso-ansi-language:EN-GB;
 	mso-fareast-language:EN-US;
 	font-weight:bold;}
+p.MsoCommentText, li.MsoCommentText, div.MsoCommentText
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-link:"Текст примечания Знак";
+	margin-top:3.0pt;
+	margin-right:0cm;
+	margin-bottom:3.0pt;
+	margin-left:0cm;
+	text-align:justify;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:UK;}
+span.MsoCommentReference
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-ansi-font-size:8.0pt;
+	mso-bidi-font-size:8.0pt;}
 a:link, span.MsoHyperlink
 	{mso-style-priority:99;
 	color:#0563C1;
@@ -807,6 +830,40 @@ p
 	font-size:12.0pt;
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:UK;}
+p.MsoCommentSubject, li.MsoCommentSubject, div.MsoCommentSubject
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-parent:"Текст примечания";
+	mso-style-link:"Тема примечания Знак";
+	mso-style-next:"Текст примечания";
+	margin-top:3.0pt;
+	margin-right:0cm;
+	margin-bottom:3.0pt;
+	margin-left:0cm;
+	text-align:justify;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:UK;
+	font-weight:bold;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-link:"Текст выноски Знак";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	mso-pagination:widow-orphan;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
 	mso-ansi-language:EN-GB;
 	mso-fareast-language:UK;}
 p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
@@ -967,6 +1024,59 @@ span.3
 	letter-spacing:.1pt;
 	mso-ansi-language:EN-GB;
 	font-weight:bold;}
+span.a0
+	{mso-style-name:"Текст примечания Знак";
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Текст примечания";
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:Arial;
+	color:black;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:UK;}
+span.a1
+	{mso-style-name:"Тема примечания Знак";
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-parent:"Текст примечания Знак";
+	mso-style-link:"Тема примечания";
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:Arial;
+	color:black;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:UK;
+	font-weight:bold;}
+span.a2
+	{mso-style-name:"Текст выноски Знак";
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Текст выноски";
+	mso-ansi-font-size:9.0pt;
+	mso-bidi-font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	mso-ascii-font-family:"Segoe UI";
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:"Segoe UI";
+	mso-bidi-font-family:"Segoe UI";
+	color:black;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:UK;}
 span.SpellE
 	{mso-style-name:"";
 	mso-spl-e:yes;}
@@ -985,6 +1095,7 @@ span.GramE
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:UK;
 	mso-fareast-language:EN-US;}
 .MsoPapDefault
 	{mso-style-type:export-only;
@@ -1709,6 +1820,7 @@ ul
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:UK;
 	mso-fareast-language:EN-US;}
 </style>
 <![endif]--><!--[if gte mso 9]><xml>
@@ -1728,84 +1840,73 @@ mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
 
 <h1 style='margin-top:0cm;margin-right:112.5pt;margin-bottom:0cm;margin-left:
 0cm;margin-bottom:.0001pt;text-indent:0cm;mso-list:none'><span lang=EN-GB
-style='font-size:16.0pt;color:#24292E'>Ukraine: Deliverable 11. Establishment
-of the special GPA communication platform integrated with national eProcurement
-System <span class=SpellE>ProZorro</span> as permanent tool to improve capacity
-building of Ukrainian business</span><span lang=EN-GB style='font-size:26.0pt;
-mso-bidi-font-size:16.0pt;color:#24292E'><o:p></o:p></span></h1>
+style='font-size:16.0pt;color:#24292E'>Template for summary case study</span><span
+lang=EN-GB style='font-size:26.0pt;mso-bidi-font-size:16.0pt;color:#24292E'><o:p></o:p></span></h1>
 
 <p class=MsoNormal style='background:white'><span lang=EN-GB style='font-size:
 10.5pt;line-height:115%;mso-bidi-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
 
-<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0 width=661
- style='width:495.9pt;border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;
  mso-yfti-tbllook:1184;mso-border-insideh:.5pt solid windowtext;mso-border-insidev:
  .5pt solid windowtext'>
  <thead>
   <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
-   <td width=226 style='width:169.85pt;border:solid windowtext 1.0pt;
-   mso-border-alt:solid windowtext .5pt;padding:4.5pt 9.75pt 4.5pt 9.75pt'>
+   <td style='border:solid windowtext 1.0pt;mso-border-alt:solid windowtext .5pt;
+   padding:4.5pt 9.75pt 4.5pt 9.75pt'>
    <p class=MsoNormal align=center style='margin-bottom:12.0pt;text-align:center'><b><span
    lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Project name</span></b><b><span
    lang=EN-GB style='mso-bidi-font-size:12.0pt;line-height:115%;mso-bidi-font-family:
    "Times New Roman"'><o:p></o:p></span></b></p>
    </td>
-   <td width=95 style='width:70.9pt;border:solid windowtext 1.0pt;border-left:
-   none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
-   padding:4.5pt 9.75pt 4.5pt 9.75pt'>
+   <td style='border:solid windowtext 1.0pt;border-left:none;mso-border-left-alt:
+   solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;padding:4.5pt 9.75pt 4.5pt 9.75pt'>
    <p class=MsoNormal align=center style='margin-bottom:12.0pt;text-align:center'><b><span
    lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Location<o:p></o:p></span></b></p>
    </td>
-   <td width=227 style='width:6.0cm;border:solid windowtext 1.0pt;border-left:
-   none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
-   padding:4.5pt 9.75pt 4.5pt 9.75pt'>
+   <td style='border:solid windowtext 1.0pt;border-left:none;mso-border-left-alt:
+   solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;padding:4.5pt 9.75pt 4.5pt 9.75pt'>
    <p class=MsoNormal align=center style='margin-bottom:12.0pt;text-align:center'><b><span
    lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Beneficiary<o:p></o:p></span></b></p>
    </td>
-   <td width=113 style='width:3.0cm;border:solid windowtext 1.0pt;border-left:
-   none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
-   padding:4.5pt 9.75pt 4.5pt 9.75pt'>
+   <td style='border:solid windowtext 1.0pt;border-left:none;mso-border-left-alt:
+   solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;padding:4.5pt 9.75pt 4.5pt 9.75pt'>
    <p class=MsoNormal align=center style='margin-bottom:12.0pt;text-align:center'><b><span
    lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Project dates<o:p></o:p></span></b></p>
    </td>
   </tr>
  </thead>
  <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes'>
-  <td width=226 style='width:169.85pt;border:solid windowtext 1.0pt;border-top:
-  none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
-  padding:4.5pt 9.75pt 4.5pt 9.75pt'>
+  <td style='border:solid windowtext 1.0pt;border-top:none;mso-border-top-alt:
+  solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal align=left style='margin-bottom:12.0pt;text-align:left'><span
   lang=EN-US style='mso-bidi-font-family:"Times New Roman";mso-ansi-language:
   EN-US'>Ukraine: </span><span lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Facilitating
   the GPA implementation and Capacity Building of Suppliers in Ukraine<o:p></o:p></span></p>
   </td>
-  <td width=95 style='width:70.9pt;border-top:none;border-left:none;border-bottom:
-  solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;mso-border-top-alt:
-  solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
-  solid windowtext .5pt;padding:4.5pt 9.75pt 4.5pt 9.75pt'>
+  <td style='border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;
+  border-right:solid windowtext 1.0pt;mso-border-top-alt:solid windowtext .5pt;
+  mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
+  padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal align=center style='margin-bottom:12.0pt;text-align:center'><span
   lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Ukraine<o:p></o:p></span></p>
   </td>
-  <td width=227 style='width:6.0cm;border-top:none;border-left:none;border-bottom:
-  solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;mso-border-top-alt:
-  solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
-  solid windowtext .5pt;padding:4.5pt 9.75pt 4.5pt 9.75pt'>
+  <td style='border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;
+  border-right:solid windowtext 1.0pt;mso-border-top-alt:solid windowtext .5pt;
+  mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
+  padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal align=center style='margin-bottom:12.0pt;text-align:center'><span
   lang=EN-GB><a href="https://www.me.gov.ua/?lang=en-GB"><span
   style='mso-bidi-font-family:"Times New Roman"'>Ministry for Development of
   Economy, Trade and Agriculture (MDETA)</span></a></span><span lang=EN-GB
-  style='mso-bidi-font-family:"Times New Roman"'>;<o:p></o:p></span></p>
-  <p class=MsoNormal align=center style='margin-bottom:12.0pt;text-align:center'><span
-  lang=EN-GB><a href="https://www.ebrd.com/home"><span style='mso-bidi-font-family:
-  "Times New Roman"'>European Bank for Reconstruction and Development (EBRD)</span></a></span><span
-  lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'><o:p></o:p></span></p>
+  style='mso-bidi-font-family:"Times New Roman"'><o:p></o:p></span></p>
   </td>
-  <td width=113 style='width:3.0cm;border-top:none;border-left:none;border-bottom:
-  solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;mso-border-top-alt:
-  solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
-  solid windowtext .5pt;padding:4.5pt 9.75pt 4.5pt 9.75pt'>
+  <td style='border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;
+  border-right:solid windowtext 1.0pt;mso-border-top-alt:solid windowtext .5pt;
+  mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
+  padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal align=center style='margin-bottom:12.0pt;text-align:center'><span
-  lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>2019-2021<o:p></o:p></span></p>
+  lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>July 2019-March 2021<o:p></o:p></span></p>
   </td>
  </tr>
 </table>
@@ -1821,14 +1922,15 @@ mso-bidi-font-family:"Times New Roman";color:#24292E'>Background<o:p></o:p></spa
 <p class=MsoNormal style='margin-top:18.0pt;margin-right:0cm;margin-bottom:
 18.0pt;margin-left:0cm;background:white'><span lang=EN-GB style='mso-bidi-font-size:
 12.0pt;line-height:115%;mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-"Times New Roman";color:#24292E'>The establishment of the communication
-web-platform aim to encourage and support the participation of interested
-suppliers in GPA covered tenders, exchanges with consultants/experts in export,
-supply-chain, certification, legal aspects, etc. and the formation of a
-coalition of GPA stakeholders in Ukraine. Such a coalition would become an
-additional organized force to cooperate with the government for the effective
-Ukrainian participation in GPA covered tenders, including plurilateral and
-bilateral cooperation at the WTO GPA Committee.<o:p></o:p></span></p>
+"Times New Roman";color:#24292E'>The establishment of the <span class=SpellE>GPAinUA</span>
+communication web-platform aims to encourage and support the participation of
+interested Ukrainian suppliers in GPA covered tenders, to set expertise<span
+style='mso-spacerun:yes'>  </span>forum for consultants/experts in export,
+supply-chain, certification, legal aspects, etc. and to facilitate the
+formation of a coalition of GPA stakeholders in Ukraine. Such a coalition would
+become an additional organized force to cooperate with the government for the
+effective Ukrainian participation in GPA covered tenders, including
+plurilateral and bilateral cooperation at the WTO GPA Committee.<o:p></o:p></span></p>
 
 <div class=MsoNormal align=center style='margin-top:18.0pt;margin-right:0cm;
 margin-bottom:18.0pt;margin-left:0cm;text-align:center;background:white'><span
@@ -1852,22 +1954,18 @@ EN-US'>The aim of this deliverable is to</span><span lang=EN-GB
 style='mso-bidi-font-size:12.0pt;line-height:115%;mso-bidi-font-family:"Times New Roman"'>
 establish a new </span><span lang=EN-GB style='mso-bidi-font-size:12.0pt;
 line-height:115%;mso-bidi-font-family:"Times New Roman";color:#222222'>special
-GPA communication platform in Ukraine</span><span lang=UK style='mso-bidi-font-size:
-12.0pt;line-height:115%;mso-bidi-font-family:"Times New Roman";color:#222222;
-mso-ansi-language:UK'>,</span><span lang=EN-GB style='mso-bidi-font-size:12.0pt;
-line-height:115%;mso-bidi-font-family:"Times New Roman";color:#222222'>
-integrated with the national </span><span lang=EN-GB style='mso-bidi-font-size:
-12.0pt;line-height:115%;mso-bidi-font-family:"Times New Roman"'>eProcurement
-System <span class=SpellE>ProZorro</span>. Integration is an important
-condition necessary to provide wide coverage of suppliers, allowing to use
-already available market tools and communication channels as well as
-maintaining stable IT and content support.<o:p></o:p></span></p>
+GPA communication platform in Ukraine integrated with the national </span><span
+lang=EN-GB style='mso-bidi-font-size:12.0pt;line-height:115%;mso-bidi-font-family:
+"Times New Roman"'>eProcurement System <span class=SpellE>ProZorro</span>. Such
+Integration is an important condition necessary to provide wide coverage of
+suppliers, allowing to use already available market tools and communication
+channels as well as maintaining stable IT and content support.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='line-height:150%'><span lang=EN-US style='mso-bidi-font-family:
 "Times New Roman";mso-ansi-language:EN-US'>The GPA platform is hosted on the
-INFOBOX PROZORRO information, analytical and training resource, </span><span
+INFOBOX PROZORRO (information, analytical and training resource) and, </span><span
 lang=EN-GB style='mso-bidi-font-size:12.0pt;line-height:150%;mso-bidi-font-family:
-"Times New Roman"'>is available at: </span><span lang=EN-GB><a
+"Times New Roman"'>available at: </span><span lang=EN-GB><a
 href="https://infobox.prozorro.org/gpa"><span style='mso-bidi-font-size:12.0pt;
 line-height:150%;mso-bidi-font-family:"Times New Roman"'>https://infobox.prozorro.org/gpa</span></a></span><span
 lang=EN-GB style='mso-bidi-font-size:12.0pt;line-height:150%;mso-bidi-font-family:
@@ -1895,12 +1993,11 @@ the platform corresponds to the corporate style of the PROZORRO web resources.
 The “information blocks” for posting messages and publications do not provide
 for the use of images and other infographics. This is motivated by the
 optimization of the INFOBOX PROZORRO platform for the conditions of intensive
-multi-user access. The placement of publications is based on the principle of
-the Newsline with the continuous addition of content. A search for publications
-in the relevant sections can be performed through the filter tool. Each
-publication can be added in the format of text as well as file formats of
-*.docx, *.pdf, *.jpeg”, including various media formats and hyperlinks to
-third-party external resources.<o:p></o:p></span></p>
+multi-user access. The placement of publications is based on continuous
+addition of content. A search for publications in the relevant sections can be
+performed through the tailored filter. Each publication can be added in the
+format of text as well as file formats of *.docx, *.pdf, *.jpeg”, including
+various media formats and hyperlinks to third-party external resources.<o:p></o:p></span></p>
 
 <div class=MsoNormal align=center style='margin-top:18.0pt;margin-right:0cm;
 margin-bottom:18.0pt;margin-left:0cm;text-align:center;background:white'><span
@@ -2118,8 +2215,8 @@ mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol;mso-bidi-font-weight:
 bold'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span lang=EN-GB style='mso-bidi-font-size:12.0pt;
 line-height:150%;mso-bidi-font-family:"Times New Roman";mso-bidi-font-weight:
-bold'>Article of analytics of the Academy of Science of Ukraine “Evaluation criteria
-stimulating regional and local development”.<o:p></o:p></span></span></p>
+bold'>Article of analytics of the Academy of Science of Ukraine “Evaluation
+criteria stimulating regional and local development”.<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpMiddle align=left style='margin-top:0cm;
 margin-right:0cm;margin-bottom:0cm;margin-left:36.0pt;margin-bottom:.0001pt;
