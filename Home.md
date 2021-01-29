@@ -2365,7 +2365,7 @@ mso-bidi-font-family:"Times New Roman";color:#24292E'>Additional Information<o:p
      auto;text-align:left;line-height:normal;mso-list:l5 level1 lfo10;
      tab-stops:list 36.0pt;background:white;border:none;mso-padding-alt:0cm 0cm 0cm 0cm'><span
      lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>GitHub
-     repository:</span><span lang=EN-GB style='mso-bidi-font-size:12.0pt;
+     repository: https://github.com/EBRD-GPAinUA/GPA-communication-platform-integrated-with-eProcurement-System-ProZorro </span><span lang=EN-GB style='mso-bidi-font-size:12.0pt;
      mso-bidi-font-family:"Times New Roman"'><o:p></o:p></span></li>
  <li class=MsoNormal style='color:#24292E;mso-margin-bottom-alt:auto;
      text-align:left;line-height:normal;mso-list:l5 level1 lfo10;tab-stops:
