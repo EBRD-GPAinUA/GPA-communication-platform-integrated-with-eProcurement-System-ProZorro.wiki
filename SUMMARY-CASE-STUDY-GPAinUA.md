@@ -1,1 +1,1 @@
-SUMMARY CASE STUDY GPAinUA
+[SUMMARY CASE STUDY GPAinUA](https://github.com/EBRD-GPAinUA/GPA-communication-platform-integrated-with-eProcurement-System-ProZorro/blob/main/SUMMARY_CASE_STUDY%20GPAinUA.pptx)
