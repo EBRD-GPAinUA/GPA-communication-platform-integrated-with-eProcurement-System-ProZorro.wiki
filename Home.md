@@ -2371,7 +2371,7 @@ mso-bidi-font-family:"Times New Roman";color:#24292E'>Additional Information<o:p
      text-align:left;line-height:normal;mso-list:l5 level1 lfo10;tab-stops:
      list 36.0pt;background:white;border:none;mso-padding-alt:0cm 0cm 0cm 0cm'><span
      lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Detailed case
-     study:<o:p></o:p></span></li>
+     study: https://github.com/EBRD-GPAinUA/GPA-communication-platform-integrated-with-eProcurement-System-ProZorro/blob/main/SUMMARY_CASE_STUDY%20GPAinUA.pptx <o:p></o:p></span></li>
  <li class=MsoNormal style='color:#24292E;mso-margin-bottom-alt:auto;
      text-align:left;line-height:normal;mso-list:l5 level1 lfo10;tab-stops:
      list 36.0pt;background:white;border:none;mso-padding-alt:0cm 0cm 0cm 0cm'><span
