@@ -1840,7 +1840,7 @@ mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
 
 <h1 style='margin-top:0cm;margin-right:112.5pt;margin-bottom:0cm;margin-left:
 0cm;margin-bottom:.0001pt;text-indent:0cm;mso-list:none'><span lang=EN-GB
-style='font-size:16.0pt;color:#24292E'>Template for summary case study</span><span
+style='font-size:16.0pt;color:#24292E'>GPA communication platform integrated with eProcurement System ProZorro</span><span
 lang=EN-GB style='font-size:26.0pt;mso-bidi-font-size:16.0pt;color:#24292E'><o:p></o:p></span></h1>
 
 <p class=MsoNormal style='background:white'><span lang=EN-GB style='font-size:
