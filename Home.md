@@ -2375,7 +2375,7 @@ mso-bidi-font-family:"Times New Roman";color:#24292E'>Additional Information<o:p
  <li class=MsoNormal style='color:#24292E;mso-margin-bottom-alt:auto;
      text-align:left;line-height:normal;mso-list:l5 level1 lfo10;tab-stops:
      list 36.0pt;background:white;border:none;mso-padding-alt:0cm 0cm 0cm 0cm'><span
-     lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Other websites:<o:p></o:p></span></li>
+     lang=EN-GB style='mso-bidi-font-family:"Times New Roman"'>Other websites: https://infobox.prozorro.org/gpa ; https://www.facebook.com/gpainua <o:p></o:p></span></li>
 </ul>
 
 <p class=MsoNormal><span lang=EN-US style='mso-bidi-font-family:"Times New Roman";
