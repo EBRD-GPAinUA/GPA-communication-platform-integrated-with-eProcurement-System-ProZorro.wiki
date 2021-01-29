@@ -1,1 +1,0 @@
-[txt](https://github.com/EBRD-GPAinUA/GPA-communication-platform-integrated-with-eProcurement-System-ProZorro/blob/main/RESULTS%20OF%20THE%20SURVEY%20ON%20PARTICIPATION%20IN%20UKRAINIAN%20BUSINESS%20IN%20GPA%20PROCUREMENT.txt)
